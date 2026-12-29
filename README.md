@@ -165,7 +165,7 @@ NEXORA/
 │   └── nexora_early_prediction.pkl
 │
 ├── notebooks/
-│   └── NEXORA_Machine_Learning.ipynb
+│   └── NEXORA_Student_Performance_Analysis.ipynb
 │
 ├── app.py
 ├── prediction_engine.py
@@ -186,7 +186,7 @@ Follow these steps to run NEXORA locally.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kchakraborty094-droid/NEXORA.git
 ```
 
 ### 2. Navigate to the Project Directory
